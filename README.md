@@ -190,11 +190,6 @@ r/ChatGPTPromptGenius, r/ChatGPT, r/PromptEngineering, r/marketing, r/SaaS, r/jo
 
 ---
 
-# Packaging Notes
-
-* **Notion-ready:** paste this guide as-is; toggle headings for a clean table of contents.
-* **PDF/Doc:** export your Notion/Markdown to PDF for a lead-magnet giveaway.
-
 [1]: https://www.reddit.com/r/marketing/comments/1curxjf/what_chatgptai_prompts_you_use_the_most/?utm_source=chatgpt.com "What ChatGPT/AI prompts you use the most? : r/marketing"
 [2]: https://www.reddit.com/r/jobsearchhacks/comments/1j7fuza/prompts_for_a_good_cover_letter/ "Prompts for a good cover letter : r/jobsearchhacks"
 [3]: https://www.reddit.com/r/ChatGPT/comments/1hdaqhx/5_chatgpt_prompts_to_master_scheduling/ "5 ChatGPT Prompts to Master Scheduling : r/ChatGPT"
